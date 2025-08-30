@@ -6,7 +6,6 @@ st.set_page_config(
     layout="wide"
 )
 
-# Set dark blue HEX code
 dark_blue = "#002147"
 
 st.markdown(f"""
@@ -76,10 +75,11 @@ st.markdown(f"""
         .footer {{
             text-align: center;
             margin-top: 2.5rem;
-            background: #35363A;
+            background: #fff !important;
             border-radius: 8px;
             padding: 1.5rem;
             color: {dark_blue} !important;
+            border: 1px solid #e0e0e0;
         }}
         .footer a {{
             color: {dark_blue} !important;
