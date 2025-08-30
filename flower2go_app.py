@@ -147,7 +147,6 @@ with st.container():
     with col2:
         st.markdown('<div class="service-card">', unsafe_allow_html=True)
         st.image(
-            # Reliable new beautiful bouquet picture
             "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80",
             use_container_width=True,
             caption="Mixed Fresh Flowers for Events"
@@ -160,8 +159,7 @@ with st.container():
     with col3:
         st.markdown('<div class="service-card">', unsafe_allow_html=True)
         st.image(
-            # Reliable new pink/peach roses bouquet picture
-            "https://images.unsplash.com/photo-1465101178521-c1a9136a53a4?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=600&q=80",
             use_container_width=True,
             caption="Bouquet of Pink Roses – Daily Delivery"
         )
@@ -187,7 +185,6 @@ with st.container():
     with col5:
         st.markdown('<div class="service-card">', unsafe_allow_html=True)
         st.image(
-            # Another beautiful bouquet for variety!
             "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=600&q=80",
             use_container_width=True,
             caption="Colorful Spring Flower Basket"
