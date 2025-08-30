@@ -6,18 +6,18 @@ st.set_page_config(
     layout="wide"
 )
 
-# Set golden yellow HEX code
-gold_yellow = "#FFD700"
+# Set dark blue HEX code
+dark_blue = "#002147"
 
 st.markdown(f"""
     <style>
         body, .stApp {{
             background-color: #FFD1DC;
             font-family: Arial, sans-serif;
-            color: {gold_yellow};
+            color: {dark_blue};
         }}
         .navbar, .navbar * {{
-            color: {gold_yellow} !important;
+            color: {dark_blue} !important;
         }}
         .navbar {{
             border-radius: 8px;
@@ -38,12 +38,12 @@ st.markdown(f"""
         }}
         .navbar-links a {{
             font-size: 1.1rem;
-            color: {gold_yellow} !important;
+            color: {dark_blue} !important;
             margin: 0 18px;
             text-decoration: none;
         }}
         .navbar-links a:hover {{
-            color: #fff700 !important;
+            color: #205088 !important;
             text-decoration: underline;
         }}
         .hero-section {{
@@ -52,22 +52,21 @@ st.markdown(f"""
             border-radius: 12px;
             box-shadow: 0 4px 23px rgba(0,0,0,0.07);
             text-align: center;
-            color: {gold_yellow};
+            color: {dark_blue};
         }}
         h1, h2, h3, h4, h5, h6, label, .st-bb, .st-c5, .stMarkdown p, .stMarkdown, .footer, .contact-info {{
-            color: {gold_yellow} !important;
+            color: {dark_blue} !important;
         }}
-
         .service-card, .about-card, .delivery-card {{
             background: #fff;
             border-radius: 12px;
             box-shadow: 0 3px 16px rgba(0,0,0,.14);
             margin: 24px 0;
             padding: 1.2rem 1.6rem;
-            color: {gold_yellow};
+            color: {dark_blue};
         }}
         .service-card *, .about-card * {{
-            color: {gold_yellow} !important;
+            color: {dark_blue} !important;
         }}
         .service-img, .about-img {{
             max-width: 100%;
@@ -80,29 +79,27 @@ st.markdown(f"""
             background: #35363A;
             border-radius: 8px;
             padding: 1.5rem;
-            color: {gold_yellow} !important;
+            color: {dark_blue} !important;
         }}
         .footer a {{
-            color: {gold_yellow} !important;
+            color: {dark_blue} !important;
             margin: 0 8px;
         }}
         .pdf-link {{
-            color: {gold_yellow} !important;
+            color: {dark_blue} !important;
             font-weight: bold;
             text-decoration: underline;
         }}
         .pdf-link:hover {{
-            color: #fff700 !important;
+            color: #205088 !important;
         }}
-        /* Ensures text color in Streamlit widgets */
         .stTextInput input,
         .stTextArea textarea,
         .stSelectbox div,
         .stButton button,
         .stCheckbox div,
-        .stRadio div,
-        .st-bb, .st-c5 {gold_yellow}
-            color: {gold_yellow} !important;
+        .stRadio div {{
+            color: {dark_blue} !important;
         }}
     </style>
 """, unsafe_allow_html=True)
